@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/GoodHao/GoodHao_Scenes/UI_Demo.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Photon-HLVR/Load.unity
+    guid: 5c6f1be2775d65347843567123117871
+  - enabled: 1
+    path: Assets/crosstales/RTVoice/Demo/01-Speech.unity
+    guid: 6b5aa7bf1471d794aaec34c02a74ed81
+  - enabled: 1
+    path: Assets/crosstales/RTVoice/Demo/02-Dialog.unity
+    guid: f5a8c81ab10f0214aa849b7177dd9cc2
+  - enabled: 1
+    path: Assets/crosstales/RTVoice/Demo/03-Simple_Native.unity
+    guid: 703a67eb7caf65c4ebaa664f752f6880
+  - enabled: 1
+    path: Assets/crosstales/RTVoice/Demo/04-Simple.unity
+    guid: 30a07655b61f3c747b0bf3147c501950
+  - enabled: 1
+    path: Assets/crosstales/RTVoice/Demo/05-3DAudio.unity
+    guid: 6f1dc99dc929ffd4db0674c7425994a6
+  - enabled: 1
+    path: Assets/crosstales/RTVoice/Demo/06-Loudspeakers.unity
+    guid: 5578dc697695c124eb142a174422e8cf
+  - enabled: 1
+    path: Assets/crosstales/RTVoice/Demo/07-Sequencer.unity
+    guid: 9d3bbfa166c740945bac178af4226e31
+  - enabled: 1
+    path: Assets/crosstales/RTVoice/Demo/Exact.unity
+    guid: ddf1519c864b0d0439d26179df4b3887
+  - enabled: 1
+    path: Assets/crosstales/RTVoice/Demo/Exact_Native.unity
+    guid: 937e4e5136d0ae14a8a71760a0722bcd
+  - enabled: 1
+    path: Assets/crosstales/RTVoice/Demo/SendMessage.unity
+    guid: 75785d55265a50041a8c87ae1f3bc65c
+  - enabled: 1
+    path: Assets/crosstales/RTVoice/Demo/Speech_Mobile.unity
+    guid: bf38fd904637b684c8a080033d88fed5
+  - enabled: 1
+    path: Assets/crosstales/RTVoice/Demo/SpeechText.unity
+    guid: 52452f2164b73374cb4c7e48c9474dee
+  - enabled: 1
+    path: Assets/crosstales/RTVoice/Demo/TextFileSpeaker.unity
+    guid: 34050e7587da3ba419eb7cc2dd36780a
+  m_configObjects: {}

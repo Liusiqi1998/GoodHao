@@ -1,0 +1,17 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "OpenClaw: 导出场景",
+      "type": "shell",
+      "command": "set PATH=%PATH%;C:\\Program Files\\nodejs\\;%APPDATA%\\npm && openclaw agent --session-id default --message '导出当前Unity场景信息'",
+      "group": "build"
+    },
+    {
+      "label": "OpenClaw: 执行AI任务",
+      "type": "shell",
+      "command": "set PATH=%PATH%;C:\\Program Files\\nodejs\\;%APPDATA%\\npm && openclaw agent --session-id default --message '检查并执行待处理Unity任务'",
+      "group": "build"
+    }
+  ]
+}
